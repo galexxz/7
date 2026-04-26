@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bayanihan System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR (NOW MATCHES CSS) -->
+<div class="sidebar">
+  <h2>Bayanihan</h2>
+  <a href="#">Dashboard</a>
+  <a href="#">Requests</a>
+  <a href="#">Completed</a>
+</div>
+
+<!-- MAIN WRAPPER (IMPORTANT FIX) -->
+<div class="main">
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <h2>Bayanihan Dashboard</h2>
+
+    <div>
+      <button onclick="switchUser()">Switch User</button>
+      <span id="userDisplay"></span>
+    </div>
+  </div>
+
+  <!-- CARDS (NOW MATCHES CSS GRID) -->
+  <div class="cards">
+
+    <div class="card">
+      <h3>Total</h3>
+      <p id="total">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Ongoing</h3>
+      <p id="ongoing">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Completed</h3>
+      <p id="completed">0</p>
+    </div>
+
+  </div>
+
+  <!-- FORM BOX (NOW MATCHES CSS) -->
+  <div class="form-box">
+
+    <h3>Add Task</h3>
+
+    <input id="title" placeholder="Title">
+    <input id="desc" placeholder="Description">
+
+    <select id="offerType" onchange="handleOfferType()">
+      <option value="">Offer Type</option>
+      <option value="cash">Cash</option>
+      <option value="goods">Goods</option>
+    </select>
+
+    <input id="cashInput" placeholder="Cash" style="display:none;">
+    <input id="goodsInput" placeholder="Goods" style="display:none;">
+
+    <button onclick="addTask()">Add Task</button>
+
+  </div>
+
+  <!-- TASK LIST -->
+  <h3>Tasks</h3>
+  <div id="taskList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
